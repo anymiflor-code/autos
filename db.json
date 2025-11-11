@@ -1,0 +1,228 @@
+{
+  "autos": [
+    {
+      "id": "1",
+      "marca": "Toyota",
+      "modelo": "Corolla",
+      "anio": 2022,
+      "precio": 350000,
+      "color": "Azul"
+    },
+    {
+      "id": "2",
+      "marca": "Honda",
+      "modelo": "Civic",
+      "anio": 2021,
+      "precio": 370000,
+      "color": "Negro"
+    },
+    {
+      "id": "3",
+      "marca": "Ford",
+      "modelo": "Mustang",
+      "anio": 2023,
+      "precio": 950000,
+      "color": "Azul"
+    },
+    {
+      "id": "4",
+      "marca": "Nissan",
+      "modelo": "Sentra",
+      "anio": 2020,
+      "precio": 310000,
+      "color": "Gris"
+    },
+    {
+      "id": "5",
+      "marca": "Chevrolet",
+      "modelo": "Aveo",
+      "anio": 2022,
+      "precio": 280000,
+      "color": "Blanco"
+    },
+    {
+      "id": "6",
+      "marca": "Mazda",
+      "modelo": "CX-5",
+      "anio": 2023,
+      "precio": 520000,
+      "color": "Rojo"
+    },
+    {
+      "id": "7",
+      "marca": "Volkswagen",
+      "modelo": "Jetta",
+      "anio": 2021,
+      "precio": 400000,
+      "color": "Plata"
+    },
+    {
+      "id": "8",
+      "marca": "Hyundai",
+      "modelo": "Elantra",
+      "anio": 2020,
+      "precio": 330000,
+      "color": "Azul"
+    },
+    {
+      "id": "9",
+      "marca": "Kia",
+      "modelo": "Rio",
+      "anio": 2022,
+      "precio": 290000,
+      "color": "Gris"
+    },
+    {
+      "id": "10",
+      "marca": "Subaru",
+      "modelo": "Impreza",
+      "anio": 2023,
+      "precio": 460000,
+      "color": "Negro"
+    },
+    {
+      "id": "11",
+      "marca": "Tesla",
+      "modelo": "Model 3",
+      "anio": 2023,
+      "precio": 950000,
+      "color": "Blanco"
+    },
+    {
+      "id": "12",
+      "marca": "BMW",
+      "modelo": "X3",
+      "anio": 2022,
+      "precio": 780000,
+      "color": "Azul"
+    },
+    {
+      "id": "13",
+      "marca": "Mercedes-Benz",
+      "modelo": "C200",
+      "anio": 2021,
+      "precio": 820000,
+      "color": "Gris"
+    },
+    {
+      "id": "14",
+      "marca": "Audi",
+      "modelo": "A3",
+      "anio": 2023,
+      "precio": 750000,
+      "color": "Negro"
+    },
+    {
+      "id": "15",
+      "marca": "Jeep",
+      "modelo": "Renegade",
+      "anio": 2022,
+      "precio": 580000,
+      "color": "Verde"
+    },
+    {
+      "id": "16",
+      "marca": "Peugeot",
+      "modelo": "208",
+      "anio": 2021,
+      "precio": 320000,
+      "color": "Rojo"
+    },
+    {
+      "id": "17",
+      "marca": "Renault",
+      "modelo": "Stepway",
+      "anio": 2020,
+      "precio": 310000,
+      "color": "Azul"
+    },
+    {
+      "id": "18",
+      "marca": "Fiat",
+      "modelo": "Argo",
+      "anio": 2022,
+      "precio": 280000,
+      "color": "Blanco"
+    },
+    {
+      "id": "19",
+      "marca": "Mitsubishi",
+      "modelo": "Mirage",
+      "anio": 2021,
+      "precio": 290000,
+      "color": "Amarillo"
+    },
+    {
+      "id": "20",
+      "marca": "Suzuki",
+      "modelo": "Swift",
+      "anio": 2023,
+      "precio": 310000,
+      "color": "Rojo"
+    },
+    {
+      "id": "21",
+      "marca": "Toyota",
+      "modelo": "Camry",
+      "anio": 2023,
+      "precio": 550000,
+      "color": "Negro"
+    },
+    {
+      "id": "22",
+      "marca": "Honda",
+      "modelo": "Accord",
+      "anio": 2022,
+      "precio": 580000,
+      "color": "Gris"
+    },
+    {
+      "id": "23",
+      "marca": "Ford",
+      "modelo": "Explorer",
+      "anio": 2023,
+      "precio": 860000,
+      "color": "Azul"
+    },
+    {
+      "id": "24",
+      "marca": "Nissan",
+      "modelo": "Altima",
+      "anio": 2021,
+      "precio": 520000,
+      "color": "Blanco"
+    },
+    {
+      "id": "25",
+      "marca": "Chevrolet",
+      "modelo": "Onix",
+      "anio": 2020,
+      "precio": 300000,
+      "color": "Gris"
+    },
+    {
+      "id": "26",
+      "marca": "Mazda",
+      "modelo": "3",
+      "anio": 2021,
+      "precio": 400000,
+      "color": "Plata"
+    },
+    {
+      "id": "27",
+      "marca": "Volkswagen",
+      "modelo": "Polo",
+      "anio": 2020,
+      "precio": 320000,
+      "color": "Blanco"
+    },
+    {
+      "id": "28",
+      "marca": "Hyundai",
+      "modelo": "Tucson",
+      "anio": 2023,
+      "precio": 600000,
+      "color": "Rojo"
+    }
+  ]
+}
